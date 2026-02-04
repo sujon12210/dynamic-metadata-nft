@@ -1,0 +1,20 @@
+{
+  "interval": 86400,
+  "stages": [
+    {
+      "name": "Seed",
+      "description": "A small seed waiting to sprout.",
+      "image": "ipfs://QmSeedImageHash"
+    },
+    {
+      "name": "Sprout",
+      "description": "Life begins to emerge.",
+      "image": "ipfs://QmSproutImageHash"
+    },
+    {
+      "name": "Bloom",
+      "description": "A fully realized digital flower.",
+      "image": "ipfs://QmBloomImageHash"
+    }
+  ]
+}
